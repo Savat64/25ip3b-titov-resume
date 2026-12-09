@@ -3,38 +3,73 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Учебное веб-резюме Александра Андреевича Чацкого по комедии А. С. Грибоедова «Горе от ума».">
-  <title>Резюме Александра Чацкого — 25ИП3Б, Титов А. А.</title>
+  <meta name="description" content="Учебное веб-резюме Александра Андреевича Чацкого по комедии А. С. Грибоедова «Горе от ума». Автор — Титов А. А., группа 25ИП3Б.">
+  <title>Александр Чацкий — учебное резюме | Титов А. А.</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header>
-    <h1>Резюме Александра Чацкого</h1>
-    <p>Учебная работа по комедии А. С. Грибоедова «Горе от ума».</p>
-    <nav aria-label="Разделы резюме">
-      <a href="index.html" aria-current="page">Главная</a>
-      <a href="projects.html">Занятия</a>
-      <a href="skills.html">Умения</a>
-    </nav>
-  </header>
-  <main>
-    <figure>
-      <img src="chatsky.jpg" alt="Чацкий на фрагменте иллюстрации Д. Н. Кардовского к комедии «Горе от ума»" width="200" height="200">
-      <figcaption>Фрагмент иллюстрации Д. Н. Кардовского, 1913 г. <a href="https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D1%80%D0%B4%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9,_%D0%93%D0%BE%D1%80%D0%B5_%D0%BE%D1%82_%D1%83%D0%BC%D0%B0.jpg">Источник изображения</a>.</figcaption>
-    </figure>
-    <h2>Краткие сведения</h2>
-    <ul>
-      <li><strong>Полное имя:</strong> Александр Андреевич Чацкий.</li>
-      <li><strong>Место действия:</strong> Москва, дом Фамусова.</li>
-      <li><strong>Образование:</strong> домашнее воспитание; в пьесе Чацкий вспоминает своего наставника.</li>
-      <li><strong>Семейное положение:</strong> не женат.</li>
-      <li><strong>Дата рождения:</strong> в пьесе не указана.</li>
-    </ul>
-    <p>Чацкий — молодой образованный дворянин. После трёхлетнего отсутствия он возвращается в Москву и вступает в спор с привычными для фамусовского общества взглядами.</p>
-    <h2>Источники сведений</h2>
-    <p><a href="https://rvb.ru/19vek/griboedov/lp/text/gore-ot-uma-1.html">«Горе от ума», действие I</a>; <a href="https://rvb.ru/19vek/griboedov/lp/text/gore-ot-uma-3.html">действие III</a>; <a href="https://lithero.rgub.ru/characters/show/47">Российская государственная библиотека для молодёжи: Чацкий</a>.</p>
-  </main>
-  <footer><p>Учебная работа. Группа 25ИП3Б, Титов А. А.</p></footer>
+  <div class="page">
+    <header class="topbar">
+      <a class="brand" href="#top">Резюме персонажа</a>
+      <nav aria-label="Разделы страницы">
+        <a href="#about">О герое</a>
+        <a href="#experience">Занятия</a>
+        <a href="#sources">Источники</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="intro" aria-labelledby="name">
+        <div class="intro-text">
+          <p class="eyebrow">А. С. Грибоедов · «Горе от ума»</p>
+          <h1 id="name">Александр Андреевич Чацкий</h1>
+          <p class="lead">Молодой дворянин, вернувшийся в Москву после трёх лет отсутствия. Взгляды Чацкого становятся предметом спора с фамусовским обществом.</p>
+          <p class="note">Учебное резюме литературного героя. Данные, которых нет в пьесе, не вымышлены.</p>
+        </div>
+        <figure class="portrait">
+          <img src="chatsky.jpg" alt="Чацкий на фрагменте иллюстрации Д. Н. Кардовского к комедии «Горе от ума»" width="200" height="200">
+          <figcaption>Д. Н. Кардовский, иллюстрация к пьесе. <a href="https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D1%80%D0%B4%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9,_%D0%93%D0%BE%D1%80%D0%B5_%D0%BE%D1%82_%D1%83%D0%BC%D0%B0.jpg">Источник изображения</a></figcaption>
+        </figure>
+      </section>
+
+      <section id="about" class="section" aria-labelledby="about-title">
+        <div class="section-heading"><span>01</span><h2 id="about-title">О герое</h2></div>
+        <dl class="facts">
+          <div><dt>Полное имя</dt><dd>Александр Андреевич Чацкий</dd></div>
+          <div><dt>Место действия</dt><dd>Москва, дом Фамусова</dd></div>
+          <div><dt>Воспитание</dt><dd>Домашнее; Чацкий вспоминает своего наставника</dd></div>
+          <div><dt>Семейное положение</dt><dd>Не женат</dd></div>
+          <div><dt>Дата рождения</dt><dd>В пьесе не указана</dd></div>
+        </dl>
+      </section>
+
+      <section id="experience" class="section" aria-labelledby="experience-title">
+        <div class="section-heading"><span>02</span><h2 id="experience-title">Занятия и взгляды</h2></div>
+        <div class="cards">
+          <article>
+            <h3>Опыт</h3>
+            <p>Провёл три года вдали от Москвы. По словам Фамусова, Чацкий не служит, но хорошо пишет и переводит.</p>
+          </article>
+          <article>
+            <h3>Позиция</h3>
+            <p>Готов служить делу, но отвергает угодничество и зависимость от чужого мнения.</p>
+          </article>
+        </div>
+        <blockquote>«Служить бы рад, прислуживаться тошно» <cite>— действие II</cite></blockquote>
+      </section>
+
+      <section id="sources" class="section" aria-labelledby="sources-title">
+        <div class="section-heading"><span>03</span><h2 id="sources-title">Источники</h2></div>
+        <ol class="sources">
+          <li><a href="https://rvb.ru/19vek/griboedov/lp/text/gore-ot-uma-1.html">А. С. Грибоедов. «Горе от ума», действие I</a> — возвращение в Москву и воспитание.</li>
+          <li><a href="https://rvb.ru/19vek/griboedov/lp/text/gore-ot-uma-2.html">«Горе от ума», действие II</a> — служба, письмо и перевод.</li>
+          <li><a href="https://rvb.ru/19vek/griboedov/lp/text/gore-ot-uma-3.html">«Горе от ума», действие III</a> — семейное положение.</li>
+          <li><a href="https://lithero.rgub.ru/characters/show/47">Российская государственная библиотека для молодёжи: Чацкий</a> — справка о персонаже.</li>
+        </ol>
+      </section>
+    </main>
+
+    <footer>Лабораторная работа · 25ИП3Б · Титов А. А.</footer>
+  </div>
 </body>
 </html>
-
